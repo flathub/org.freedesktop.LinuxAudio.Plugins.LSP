@@ -80,6 +80,9 @@
   <metadata_license>CC0-1.0</metadata_license>
   <update_contact>hub_AT_figuiere.net</update_contact>
   <releases>
+    <release date="2026-10-30" version="1.2.38">
+      <url>https://github.com/lsp-plugins/lsp-plugins/releases/tag/1.2.38</url>
+    </release>
     <release date="2026-10-30" version="1.2.37">
       <url>https://github.com/lsp-plugins/lsp-plugins/releases/tag/1.2.37</url>
     </release>
